@@ -1,0 +1,48 @@
+name: tic_tac_toe_mobile
+description: "Tic Tac Toe: six worlds, three rivals, for phones and tablets."
+publish_to: 'none'
+version: 1.1.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  audioplayers: ^6.6.0
+  characters: ^1.4.0
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.3.2
+  google_mobile_ads: 6.0.0
+  shared_preferences: ^2.5.3
+  vibration: ^3.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/textures/
+    - assets/fonts/LICENSE.txt
+  fonts:
+    - family: Lilita One
+      fonts: [{asset: assets/fonts/lilita-one.ttf}]
+    - family: Kavoon
+      fonts: [{asset: assets/fonts/kavoon.ttf}]
+    - family: Shrikhand
+      fonts: [{asset: assets/fonts/shrikhand.ttf}]
+    - family: Luckiest Guy
+      fonts: [{asset: assets/fonts/luckiest-guy.ttf}]
+    - family: Titan One
+      fonts: [{asset: assets/fonts/titan-one.ttf}]
+    - family: New Rocker
+      fonts: [{asset: assets/fonts/new-rocker.ttf}]
+    - family: Baloo 2
+      fonts:
+        - {asset: assets/fonts/baloo-2-500.ttf, weight: 500}
+        - {asset: assets/fonts/baloo-2-600.ttf, weight: 600}
+        - {asset: assets/fonts/baloo-2-700.ttf, weight: 700}
+        - {asset: assets/fonts/baloo-2-800.ttf, weight: 800}
