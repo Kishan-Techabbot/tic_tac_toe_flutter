@@ -4,7 +4,7 @@ Six worlds, three rivals, phones and tablets. Everything on screen is drawn in D
 
 ## Structure (MVVM with Riverpod)
 
-| Folder | What it holds |
+| Folder | What it hold |
 | --- | --- |
 | `lib/model` | Rules, rivals, save data, worlds and their texts. Plain Dart. |
 | `lib/data` | Saving, sound, vibration and ads. |
