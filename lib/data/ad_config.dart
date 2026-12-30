@@ -11,10 +11,10 @@ abstract final class AdConfig {
       : 'ca-app-pub-6852020653781326/5596181147';
 
   /// Full-screen ad after a win. Must be an *interstitial* unit: Google allows rewarded ads only when
-  /// the player chooses to watch one. While the release ID is empty, release builds do not show it.
+  /// the player chooses to watch one.
   static const interstitial = testAds
       ? 'ca-app-pub-3940256099942544/1033173712'
-      : '';
+      : 'ca-app-pub-6852020653781326/2849526476';
 
   /// 1 shows it after every win, 2 after every second win, and so on.
   static const winsPerAd = 1;

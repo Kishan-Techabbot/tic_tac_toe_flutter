@@ -11,8 +11,12 @@ Six worlds, three rivals, phones and tablets. Everything on screen is drawn in D
 | `lib/view_model` | Riverpod notifiers: match, navigation, dialogs, save, world travel. |
 | `lib/view` | Screens, dialogs, widgets, scenes and effects. |
 | `lib/theme` | One skin per world, screen metrics and the painting code. |
-| `lib/art` | Drawings as pure Dart data (`lib/art/worlds/*_art.dart`, `inks`, `icons`, and `sprites`). |
+| `lib/art` | Drawings as Dart data. `lib/art/worlds/*_art.dart`, `inks`, `icons` and `sprites` are generated. |
 | `assets` | Fonts, sounds and two grain textures. |
+
+`tool/generate_art.mjs` turned the template's drawings into Dart. It is a development tool and not part of the app:
+
+    node tool/generate_art.mjs "../../design/Tic Tac Toe"
 
 ## Commands
 
@@ -29,7 +33,6 @@ Render screenshots of every screen and world:
 - The banner sits at the bottom of the home, settings and game screens (`BannerSpace.places`).
 - A full-screen ad comes up when the player taps Rematch or Try Medium/Hard after a win. `winsPerAd` sets how often.
 - Unit IDs are in `lib/data/ad_config.dart`, the app ID in `AndroidManifest.xml`. Debug builds always use Google's test ads.
-- The release ID of the full-screen ad is still empty: create an *interstitial* unit in AdMob and fill it in.
 
 ## Before a store release
 
